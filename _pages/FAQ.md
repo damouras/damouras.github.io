@@ -5,15 +5,18 @@ permalink: /FAQ/
 author_profile: true
 ---
 ## Academic References
-I am happy to provide references to students who want to pursue graduate studies. Nevertheless, in order for my references to be substantiated and effective, I require that you have taken at least two courses from me with marks above 70 (B-). If you want to ask for a reference, make sure you take all of the following steps:
-- Contact me at least two weeks before the due date; preferably well more in advance
-- For graduate study applications, send me a list with all the schools & programs you are applying to together with their application deadlines
-- Send me electronic copies of your:
+I am happy to provide references to students who want to pursue graduate studies. Nevertheless, in order for my references to be substantiated and effective, I require that you have taken at least two courses from me with marks above 70 (B-).
+
+To request a reference, fill out the **[Reference Request form](https://forms.cloud.microsoft/r/CaLDZPbLLM)** at least two weeks before your first deadline; preferably well more in advance. Before you start, have the following ready:
+
+- List of all the schools & programs you are applying to, together with their application deadlines
+- List of all courses you took with me and of any other interaction we had (e.g. projects or TAships supervised)
+- Electronic copies of your:
 	+ Complete & most recent (unofficial) transcript
 	+ Resume used for your application
 	+ Cover letter used for your application (if any)
-	+ Headshot photo of yourself	
-- Send me a list of all courses you took with me and of any other interaction we had (e.g. projects or TAships supervised)
+	+ Headshot photo of yourself
+
 Note that if any of the above is missing, I reserve the right to decline your reference request.
 
 
